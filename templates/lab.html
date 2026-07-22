@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block head %}
+<link rel="stylesheet" href="/static/graph.css"/>
+
+{% endblock %}
+
+{% block extra %}
+{% endblock %}
+
+
+{% block content %}
+	<section>
+		<section>{{ content|safe }}</section>
+		<div class="diagram">
+			<h4>Home - Network</h4>
+			<div class="box">
+				<h4>PFSense Router</h4>
+				<div class="set">
+					<div><img src="/static/icons/openvpn.svg" />OpenVPN</div>
+					<div><img src="/static/icons/wireguard.svg" />WireGuard</div>
+					<div>PFBlocker</div>
+					<div>DNS Resolver</div>
+				</div>
+			</div>
+			<div class="diagram">
+				<h4>Main Server - ProxMox</h4>
+				<div class="diagram-content">
+					<div class="box"> {# Jellyfin box #}
+						<h4>JellyBox - NixOS</h4>
+						<div>
+							<div class="set">
+								<div><img src="/static/icons/prowlarr.svg" />Prowlarr</div>	
+								<div><img src="/static/icons/radarr.svg" />Radarr</div>	
+								<div><img src="/static/icons/sonarr.svg" />Sonarr</div>
+								<div><img src="/static/icons/readarr.svg" />Readarr</div>
+								<div><img src="/static/icons/sabnzbd.svg" />SabNzBd</div>
+							</div>
+							<div class="set">
+								<div><img src="/static/icons/jellyfin.svg" />Jellyfin</div>
+								<div><img src="/static/icons/kavita.svg" />Kavita</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="box">
+						<h4>Nextcloud - NixOS</h4>
+						<div class="set">
+							<div><img src="/static/icons/nextcloud.svg" />Nextcloud</div>
+							<div><img src="/static/icons/onlyoffice.svg" />OnlyOffice</div>
+						</div>
+					</div>
+
+					<div class="box"> {# Random Services #}
+						<h4>Single Service LXC Containers</h4>
+						<div class="set">
+							<div><img src="/static/icons/homarr.svg" />Homarr</div>
+							<div><img src="/static/icons/gotify.svg" />Gotify</div>
+							<div><img src="/static/icons/vikunja.svg" />Vikunja</div>
+							<div><img src="/static/icons/searxng.svg" />SearXNG</div>
+						</div>
+					</div>
+					<div> {# NGNIXProxyManager #}
+						<div>
+							<div class="set">
+								<div><img src="/static/icons/nginx-proxy-manager.svg" />NginxProxyManger</div>
+								<div>CloudFlare Tunnel</div>
+							</div>
+
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</section>
+	
+
+
+
+  {{ super() }}
+{% endblock %}

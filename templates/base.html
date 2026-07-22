@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>{% block title %}{{ title }} - Peter Berndtsson{% endblock %}</title>
+		<link rel="stylesheet" href="/static/style.css" />
+		<script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.8/dist/htmx.min.js"></script>
+
+		{# <script src="/static/scripts/shader.js" type="module"></script> #}
+		<script src="/static/scripts/index.js" type="module"></script>
+		<script src="/static/scripts/graph.js" type="module"></script>
+		{% block head %}{% endblock %}
+	</head>
+
+	<body>
+		{% block extra %}
+		{% endblock %}
+
+		<div class="bg-moon">
+			<img width="200" height="200" src="/static/img/moon.png"></img>
+		</div>
+		<canvas id="bg-canvas"></canvas>
+		{% block header %} 
+		<header> 
+			<h1>{{ header }}</h1>
+			<nav>
+				<a href="/">Home</a>
+				<a href="/lab">The Lab</a>
+			</nav>
+		</header>
+			
+		{% endblock %}
+		<main>
+			{% block content %}
+			{% endblock %}
+		</main>
+	</body>
+
+</html>

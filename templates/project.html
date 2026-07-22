@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block head %} {% endblock %}
+{% block title %} {{ frontmatter.title }}  {% endblock %}
+
+{% block content %}
+<section>
+		<h1>{{ frontmatter.title }}</h1>
+		<div> {{ content|safe }} </div>
+</section>
+{% endblock %}

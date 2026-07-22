@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="petal.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.0797138"
+     inkscape:cx="396.40134"
+     inkscape:cy="561.25984"
+     inkscape:window-width="2542"
+     inkscape:window-height="1388"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="fill:#ff7d8c;fill-opacity:1;stroke-width:0.264583"
+       d="m 82.091585,75.965346 c 23.875255,9.579039 38.204385,17.369458 59.056925,37.737624 31.09539,30.3731 15.92822,79.39604 -2.20544,93.85396 C 120.8094,222.01485 80.621287,221.52476 58.321781,184.52228 36.022277,147.51981 38.367545,142.53199 33.081683,120.07426 28.872997,102.19306 28.180692,65.183167 28.180692,65.183167 c 0,0 30.035635,1.20314 53.910893,10.782179 z"
+       id="path1"
+       sodipodi:nodetypes="zsssacz" />
+  </g>
+</svg>

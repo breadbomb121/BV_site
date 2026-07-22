@@ -1,0 +1,58 @@
+.diagram {
+	place-items: center;
+}
+
+.diagram img {
+    width: 24px;
+    height: 24px;
+    display: inline;
+}
+
+.diagram-content {
+	display: flex;
+	justify-items: center; 
+	flex-wrap: wrap;
+	border: 2px solid var(--accent0);
+
+}
+
+.diagram h4 {
+	place-self: start;
+	margin: 0px;
+}
+
+div.box {
+	padding: 0.5rem;
+	margin: 1rem;
+	width: max-content;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	justify-items: center;
+	align-items: center;
+}
+.box h4 {
+	text-align: center;
+}
+.box > div {
+	display: flex;
+	border: 2px solid var(--accent0);
+	padding: 0.5rem;
+	flex-wrap: wrap;	
+	height: fit-content;
+	justify-content: center;
+
+	gap: 0.33rem;
+}
+.set > div {
+	display: flex;
+	place-items: center;
+	gap: 0.33rem;
+}
+div.set {
+	margin: 0rem 1rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+
+}

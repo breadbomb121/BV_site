@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block head %}
+{% endblock %}
+
+{% block extra %}
+{% endblock %}
+
+
+{% block content %}
+	<section>
+			<h2>Hey, I am Peter Berndtsson</h2>
+			<h3>I like to build things, such as websites, games, and CLI tools</h3>
+
+	</section>
+	<section>
+			<p>
+				I build software across backend services, data pipelines, and end user applications.
+				My Goal when writing software is to solve problems, or making someone else's work easier.
+			</p>
+			<p>I also do like to make stuff for myself, usually for fun</p>
+	</section>
+	<section class="projects">
+		<h3>Projects</h3>
+		<div class="project-container">
+			{% for project in project_info if project.featured %}
+			<div class="project-card">
+				<div class="card-content">
+					<div>
+						<h4 class="card-header">
+							{{ project.title }}	
+						</h4>
+						<ul class="tags">
+							{% for tag in project.tags %}
+								<li>{{ tag }}</li>	
+							{% endfor %}
+						</ul>
+					</div>
+					<p class="card-body">{{ project.summary }}</p>
+				</div>
+				<div class="card-footer">
+					<a href="/projects/{{project.slug}}">Read More</a>		
+				</div>
+			</div>
+			{% endfor %}
+		</div>
+	</section>
+
+  {{ super() }}
+{% endblock %}

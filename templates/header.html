@@ -1,0 +1,26 @@
+<header>
+	<h1> {{ title }}</h1>
+</header>
+
+
+
+<article class="projects">
+	{{ range .projects }}
+	<div class="project-card">
+		<div class="card-content">
+			<div>
+				<h2> {{.Title }} </h2>
+				<ul class="tags">
+					{{ range .Tags }}
+					<li>{{ . }}</li>
+					{{ end }}
+				</ul>
+			</div>
+			<div>{{ .Summary }}</div>
+		</div>
+		<div class="card-footer">
+			<a href="/projects/{{ .Slug }}">Read More</a>
+		</div>
+	</div>	
+	{{ end }}
+</article>
