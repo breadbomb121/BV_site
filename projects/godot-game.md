@@ -15,7 +15,7 @@ Game that was made in a small team, for a game development class. Our game turne
 
 ## Mechanics
 
-Fighting games have an extremly high amount of systems, meaning that there were alot of componentsthat needed to be written and integrated including
+Fighting games have an extremly high amount of systems, meaning that there were alot of components that needed to be written and integrated including
 
 - Player Finite State Machine
 - Input Buffer and Motion Inputs
@@ -30,7 +30,7 @@ When writing the state machine for the player, leveraged the Node system in Godo
 There was a lot of repeat code and we had to concider how we can simplify this so that we are writing less boiler plate, which we achieved in two ways.
 
 ### State Composition
-We made Individual states have children that were the components of state, so smaller, common behevior could be made into components and used across states. Some of these states required no setup help besides the player, such as being affected by gravity or friction. In other words, these states were passive. Passive states could be added, and the state itself would handle the rest. Other states required some extra help to set up. The most commonly used by far was the InputComponent, which would change the player's state if they changed their input.
+We made Individual states have children that were the components of state, so smaller, common behavior could be made into components and used across states. Some of these states required no setup help besides the player, such as being affected by gravity or friction. In other words, these states were passive. Passive states could be added, and the state itself would handle the rest. Other states required some extra help to set up. The most commonly used by far was the InputComponent, which would change the player's state if they changed their input.
 
 This InputComponent would used on more than half of the states, and required defining every single input, state pair, which defeats the point of using this component. This led to a system that leveraged this component
 

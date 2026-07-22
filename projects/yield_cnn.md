@@ -31,12 +31,12 @@ The loss functions was a combination of Root Mean Squared Error, Mean Absoulte E
 
 
 ## Results
-By the end, this model had comparable error to other models that have been made with around 80% accuracy, which concidering the dataset, and application is resonable.
+By the end, this model had comparable error to other models that have been made with around 80% accuracy, which concidering the dataset, and application is resonable. Yield prediction has historically been really hard to get really high accuracy, since there are so many things that play into yield.
 
 
-## Possible improvments
-There are quite a few ways that I could improove this model. First would be to change when the LSTM Convolution happens in the model, I used it right before the bottleneck of the U-net, when the dimensonality of the data is the highest. This really slows down the model.
+## Possible improvement 
+There are quite a few ways that I could improve this model. First would be to change when the LSTM Convolution happens in the model, I used it right before the bottleneck of the U-net, when the dimensonality of the data is the highest. This really slows down the model.
 
 ---
 
-This was a really fun project to take on, despite it taking an extremly long time (training took really long and I had alot of learning to do). This is another project that really chanllenged my communications, since I had a lot of meetings explaining how this model works to non-technical members of the team. It also challenged my ability to plan and organize, since there was alot of code that needed to be handled, and I waited far too long before refactoring and reorganizaing.
+This was a really fun project to take on, despite it taking an extremely long time (training took really long and I had alot of learning to do). This is another project that really chanllenged my communications, since I had a lot of meetings explaining how this model works to non-technical members of the team. It also challenged my ability to plan and organize, since there was alot of code that needed to be handled, and I waited far too long before refactoring and reorganizaing.
